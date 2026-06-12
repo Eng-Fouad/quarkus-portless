@@ -1,0 +1,12 @@
+name: Portless
+description: Friendly local domains with trusted HTTPS for your application and its Dev Services, replicating portless.sh
+metadata:
+  keywords:
+    - portless
+    - dev-services
+    - proxy
+    - https
+    - domains
+  categories:
+    - "miscellaneous"
+  status: "experimental"
